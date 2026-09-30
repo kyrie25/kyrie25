@@ -1,11 +1,11 @@
-<!-- <div align="center">
+<div align="center">
 	<h6>❤️</h6>
 	<a href="https://x.com/Wuthering_Waves/status/2048585423933390870?s=20">
 		 <img width="3840" height="2160" alt="Denia" src="https://github.com/user-attachments/assets/9331d46f-f573-4cbe-95c6-31acbca9c53f" />
 	</a>
 </div>
 
-<hr> -->
+<hr>
 
 <div align="center">
 	<a href="https://discord.com/users/368399721494216706"><img src="https://lanyard.kyrie25.dev/api/368399721494216706?imgStyle=square&useDisplayName=true" /></a>  
