@@ -17,6 +17,6 @@
 	<a href="http://kyrie25.dev"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=kyrie25&theme=react&layout=compact&langs_count=8&card_width=415&hide_border=true" height=167 />  </a>
 </div>
 
-<div align="center">
+<!-- <div align="center">
 	<a href="http://kyrie25.dev"><img src="https://github-stats-extended.vercel.app/api/wakatime?username=kyrie25&theme=react&layout=compact&hide_border=true" />  </a>
-</div>
+</div> -->
