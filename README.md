@@ -9,7 +9,11 @@
 
 <div align="center">
 	<a href="https://discord.com/users/368399721494216706"><img src="https://lanyard.kyrie25.dev/api/368399721494216706?imgStyle=square&useDisplayName=true&animatedNameplate=true&animatedDecoration=true" /></a>  
-	<a href="https://last.fm/user/kyrie25"><img src="https://lastfm-recently-played.vercel.app/api?user=kyrie25&count=3" height=200 /></a>
+	<a href="https://last.fm/user/kyrie25"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=kyrie25&amp;theme=dark&amp;count=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=kyrie25&amp;theme=light&amp;count=3" />
+  <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=kyrie25&amp;theme=dark&amp;count=3" alt="Last.fm recently played" height="200" />
+</picture></a>
 </div>
 
 <div align="center">
